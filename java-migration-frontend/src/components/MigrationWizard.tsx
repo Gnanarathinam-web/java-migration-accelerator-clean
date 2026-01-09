@@ -13,7 +13,6 @@ import {
 import type {
   RepoInfo,
   RepoAnalysis,
-  RepoFilesResponse,
   RepoFile,
   MigrationResult,
   ConversionType,
